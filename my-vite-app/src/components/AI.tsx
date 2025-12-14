@@ -3,7 +3,6 @@ import React, { useState } from 'react';
 import { FileUp, History } from 'lucide-react';
 import { useAnalysis } from './useAnalysis';
 import Header from './Header';
-import StatsCards from './StatsCards';
 import UploadTab from './UploadTab';
 import HistoryTab from './HistoryTab';
 import RequirementsList from './RequirementsList';

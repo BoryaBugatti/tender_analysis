@@ -12,7 +12,6 @@ interface RecommendationsListProps {
 const RecomendationsList: React.FC<RecommendationsListProps> = ({
   recommendations,
   textClass,
-  mutedClass,
   isDark,
 }) => {
   // Если рекомендаций нет - не показываем компонент
